@@ -29,6 +29,7 @@
 ### Arquitectura & DI
 ![MVVM](https://img.shields.io/badge/MVVM-Clean_Architecture-FF6F00?style=for-the-badge)
 ![Hilt](https://img.shields.io/badge/Hilt-DI-FF6F00?style=for-the-badge&logo=google&logoColor=white)
+![Koin](https://img.shields.io/badge/Koin-DI-E24462?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Room](https://img.shields.io/badge/Room-SQLite-3DDC84?style=for-the-badge&logo=android&logoColor=white)
  
 ### Networking & Librerías
@@ -43,7 +44,6 @@
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
  
 ---
-
 <p align="left">
   <i>Siempre aprendiendo, siempre construyendo.</i> 🚀
 </p>
